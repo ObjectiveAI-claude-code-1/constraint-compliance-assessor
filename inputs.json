@@ -1,0 +1,2701 @@
+[
+  {
+    "value": {
+      "library": "React - MIT licensed, maintained by Meta. 10+ maintainers, 100+ releases/year, 15 transitive dependencies all maintained, zero critical CVEs, strong community.",
+      "context": {
+        "project_type": "frontend",
+        "industry": "consumer",
+        "deployment_model": "cloud-vm",
+        "security_level": "moderate",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT",
+          "Apache-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "React - MIT licensed, maintained by Meta. 10+ maintainers, 100+ releases/year, 15 transitive dependencies all maintained, zero critical CVEs, strong community."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "React - MIT licensed, maintained by Meta. 10+ maintainers, 100+ releases/year, 15 transitive dependencies all maintained, zero critical CVEs, strong community."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "React - MIT licensed, maintained by Meta. 10+ maintainers, 100+ releases/year, 15 transitive dependencies all maintained, zero critical CVEs, strong community."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Left-pad - Single developer maintained, 3 commits in 2 years, 500 open issues with no responses, archived status on GitHub, frequently abandoned npm packages depend on it.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "containerized",
+        "security_level": "moderate",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Left-pad - Single developer maintained, 3 commits in 2 years, 500 open issues with no responses, archived status on GitHub, frequently abandoned npm packages depend on it."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Left-pad - Single developer maintained, 3 commits in 2 years, 500 open issues with no responses, archived status on GitHub, frequently abandoned npm packages depend on it."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Left-pad - Single developer maintained, 3 commits in 2 years, 500 open issues with no responses, archived status on GitHub, frequently abandoned npm packages depend on it."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "TensorFlow - 450MB binary, 200+ transitive dependencies, requires GPU compute, local filesystem dependencies.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "serverless",
+        "security_level": "basic",
+        "timeline": "months",
+        "existing_dependencies": [
+          "MIT"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "TensorFlow - 450MB binary, 200+ transitive dependencies, requires GPU compute, local filesystem dependencies."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "TensorFlow - 450MB binary, 200+ transitive dependencies, requires GPU compute, local filesystem dependencies."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "TensorFlow - 450MB binary, 200+ transitive dependencies, requires GPU compute, local filesystem dependencies."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Linux kernel - GPLv2 licensed, maintained by Linus Torvalds and thousands of contributors, 10+ subsystem maintainers, used in billions of devices, regularly audited.",
+      "context": {
+        "project_type": "open-source",
+        "industry": "consumer",
+        "deployment_model": "onpremises",
+        "security_level": "high",
+        "timeline": "long-term-production",
+        "existing_dependencies": []
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Linux kernel - GPLv2 licensed, maintained by Linus Torvalds and thousands of contributors, 10+ subsystem maintainers, used in billions of devices, regularly audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Linux kernel - GPLv2 licensed, maintained by Linus Torvalds and thousands of contributors, 10+ subsystem maintainers, used in billions of devices, regularly audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Linux kernel - GPLv2 licensed, maintained by Linus Torvalds and thousands of contributors, 10+ subsystem maintainers, used in billions of devices, regularly audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "MongoDB - AGPL licensed core version, requires open-sourcing or commercial license for proprietary use in SaaS, no free tier for commercial deployment.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "cloud-vm",
+        "security_level": "moderate",
+        "timeline": "years",
+        "existing_dependencies": [
+          "MIT",
+          "Apache-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "MongoDB - AGPL licensed core version, requires open-sourcing or commercial license for proprietary use in SaaS, no free tier for commercial deployment."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "MongoDB - AGPL licensed core version, requires open-sourcing or commercial license for proprietary use in SaaS, no free tier for commercial deployment."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "MongoDB - AGPL licensed core version, requires open-sourcing or commercial license for proprietary use in SaaS, no free tier for commercial deployment."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Firebase Realtime Database - Cloud-hosted, no HIPAA BAA support, sends data to Google servers without encryption-at-rest option.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "healthcare",
+        "deployment_model": "cloud-vm",
+        "security_level": "critical",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Firebase Realtime Database - Cloud-hosted, no HIPAA BAA support, sends data to Google servers without encryption-at-rest option."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Firebase Realtime Database - Cloud-hosted, no HIPAA BAA support, sends data to Google servers without encryption-at-rest option."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Firebase Realtime Database - Cloud-hosted, no HIPAA BAA support, sends data to Google servers without encryption-at-rest option."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Log4j 2.14.0 - Contains unpatched Log4Shell CVE-2021-44228 critical RCE vulnerability, affects millions of systems globally.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "finance",
+        "deployment_model": "cloud-vm",
+        "security_level": "critical",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT",
+          "Apache-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Log4j 2.14.0 - Contains unpatched Log4Shell CVE-2021-44228 critical RCE vulnerability, affects millions of systems globally."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Log4j 2.14.0 - Contains unpatched Log4Shell CVE-2021-44228 critical RCE vulnerability, affects millions of systems globally."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Log4j 2.14.0 - Contains unpatched Log4Shell CVE-2021-44228 critical RCE vulnerability, affects millions of systems globally."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Express.js - MIT licensed, 50 transitive dependencies, all actively maintained and reputable, 2 core maintainers, large community, releases every 2-4 weeks.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "containerized",
+        "security_level": "moderate",
+        "timeline": "years",
+        "existing_dependencies": [
+          "MIT",
+          "Apache-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Express.js - MIT licensed, 50 transitive dependencies, all actively maintained and reputable, 2 core maintainers, large community, releases every 2-4 weeks."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Express.js - MIT licensed, 50 transitive dependencies, all actively maintained and reputable, 2 core maintainers, large community, releases every 2-4 weeks."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Express.js - MIT licensed, 50 transitive dependencies, all actively maintained and reputable, 2 core maintainers, large community, releases every 2-4 weeks."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "JetBrains IntelliJ SDK - Requires internet connectivity for license validation on each build, cannot function in air-gapped environments.",
+      "context": {
+        "project_type": "proprietary-onpremises",
+        "industry": "defense",
+        "deployment_model": "air-gapped",
+        "security_level": "critical",
+        "timeline": "years",
+        "existing_dependencies": []
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "JetBrains IntelliJ SDK - Requires internet connectivity for license validation on each build, cannot function in air-gapped environments."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "JetBrains IntelliJ SDK - Requires internet connectivity for license validation on each build, cannot function in air-gapped environments."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "JetBrains IntelliJ SDK - Requires internet connectivity for license validation on each build, cannot function in air-gapped environments."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Electron - 150MB framework with 400+ transitive dependencies, designed for desktop apps. Attempted use in embedded IoT with 256MB flash storage.",
+      "context": {
+        "project_type": "proprietary-onpremises",
+        "industry": "consumer",
+        "deployment_model": "embedded",
+        "security_level": "moderate",
+        "timeline": "years",
+        "existing_dependencies": []
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Electron - 150MB framework with 400+ transitive dependencies, designed for desktop apps. Attempted use in embedded IoT with 256MB flash storage."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Electron - 150MB framework with 400+ transitive dependencies, designed for desktop apps. Attempted use in embedded IoT with 256MB flash storage."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Electron - 150MB framework with 400+ transitive dependencies, designed for desktop apps. Attempted use in embedded IoT with 256MB flash storage."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Go standard library net/http - Zero transitive dependencies, MIT licensed, maintained by Google/thousands of contributors, 15+ years stable, regularly security audited.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "containerized",
+        "security_level": "high",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Go standard library net/http - Zero transitive dependencies, MIT licensed, maintained by Google/thousands of contributors, 15+ years stable, regularly security audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Go standard library net/http - Zero transitive dependencies, MIT licensed, maintained by Google/thousands of contributors, 15+ years stable, regularly security audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Go standard library net/http - Zero transitive dependencies, MIT licensed, maintained by Google/thousands of contributors, 15+ years stable, regularly security audited."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Google Polymer - Once Google's official web components library. Deprecated as Google shifted to Lit-element. In maintenance-only mode, no new features, community moving away.",
+      "context": {
+        "project_type": "frontend",
+        "industry": "consumer",
+        "deployment_model": "cloud-vm",
+        "security_level": "basic",
+        "timeline": "prototype-weeks",
+        "existing_dependencies": [
+          "Apache-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Google Polymer - Once Google's official web components library. Deprecated as Google shifted to Lit-element. In maintenance-only mode, no new features, community moving away."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Google Polymer - Once Google's official web components library. Deprecated as Google shifted to Lit-element. In maintenance-only mode, no new features, community moving away."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Google Polymer - Once Google's official web components library. Deprecated as Google shifted to Lit-element. In maintenance-only mode, no new features, community moving away."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Chardet - Single file Python library for character encoding detection. Zero dependencies. Actively maintained. Used in millions of projects. Part of Python tooling ecosystem.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "containerized",
+        "security_level": "moderate",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chardet - Single file Python library for character encoding detection. Zero dependencies. Actively maintained. Used in millions of projects. Part of Python tooling ecosystem."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chardet - Single file Python library for character encoding detection. Zero dependencies. Actively maintained. Used in millions of projects. Part of Python tooling ecosystem."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chardet - Single file Python library for character encoding detection. Zero dependencies. Actively maintained. Used in millions of projects. Part of Python tooling ecosystem."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "SQLite - Single-file database, zero external dependencies, used in billions of applications, actively maintained, no known critical vulnerabilities.",
+      "context": {
+        "project_type": "proprietary-onpremises",
+        "industry": "consumer",
+        "deployment_model": "embedded",
+        "security_level": "high",
+        "timeline": "long-term-production"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "SQLite - Single-file database, zero external dependencies, used in billions of applications, actively maintained, no known critical vulnerabilities."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "SQLite - Single-file database, zero external dependencies, used in billions of applications, actively maintained, no known critical vulnerabilities."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "SQLite - Single-file database, zero external dependencies, used in billions of applications, actively maintained, no known critical vulnerabilities."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "AWS SDK - Large dependency tree, complex library, multiple transitive dependencies, actively maintained by Amazon team, used in millions of projects.",
+      "context": {
+        "project_type": "proprietary-saas",
+        "industry": "consumer",
+        "deployment_model": "serverless",
+        "security_level": "high",
+        "timeline": "long-term-production",
+        "existing_dependencies": [
+          "MIT",
+          "Apache-2.0",
+          "BSD-3-Clause",
+          "ISC",
+          "MPL-2.0"
+        ]
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "AWS SDK - Large dependency tree, complex library, multiple transitive dependencies, actively maintained by Amazon team, used in millions of projects."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "NO_VIOLATIONS"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE_CONCERN"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "SIGNIFICANT_VIOLATION"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HARD_DISQUALIFICATION"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate dependency footprint."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "AWS SDK - Large dependency tree, complex library, multiple transitive dependencies, actively maintained by Amazon team, used in millions of projects."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "MINIMAL"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "LIGHT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "MODERATE"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEAVY"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "EXCESSIVE"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Evaluate maintenance and community health."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "AWS SDK - Large dependency tree, complex library, multiple transitive dependencies, actively maintained by Amazon team, used in millions of projects."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "EXCELLENT"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "GOOD"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CONCERNING"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "POOR"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+        }
+      }
+    ],
+    "outputLength": null
+  }
+]

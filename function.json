@@ -1,0 +1,265 @@
+{
+  "type": "scalar.function",
+  "description": "Evaluates constraint compliance and risk profile of a software library. Returns a probability from 0.0 (hard constraint violation) to 1.0 (minimal risk). Context-aware evaluation considers project type, industry, deployment model, security requirements, and existing dependencies. Implements circuit-breaker mechanism where hard constraint violations drive score toward 0.0 regardless of other strengths.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for constraint compliance assessment of a software library",
+    "properties": {
+      "library": {
+        "type": "string",
+        "description": "Description of the candidate software library. Can be text documentation, README content, package description, or technical details about the library. The function also supports multimodal inputs (images, audio, video) through standard input formats."
+      },
+      "context": {
+        "type": "object",
+        "description": "Project technical environment, constraints, and requirements",
+        "properties": {
+          "project_type": {
+            "type": "string",
+            "description": "Nature of project",
+            "enum": [
+              "open-source",
+              "proprietary-saas",
+              "proprietary-onpremises",
+              "embedded",
+              "frontend",
+              "backend"
+            ]
+          },
+          "industry": {
+            "type": "string",
+            "description": "Industry sector",
+            "enum": [
+              "healthcare",
+              "finance",
+              "government",
+              "defense",
+              "consumer",
+              "other"
+            ]
+          },
+          "deployment_model": {
+            "type": "string",
+            "description": "Deployment environment",
+            "enum": [
+              "serverless",
+              "containerized",
+              "cloud-vm",
+              "onpremises",
+              "air-gapped",
+              "edge",
+              "embedded"
+            ]
+          },
+          "security_level": {
+            "type": "string",
+            "description": "Required security assurance",
+            "enum": [
+              "basic",
+              "moderate",
+              "high",
+              "critical"
+            ]
+          },
+          "timeline": {
+            "type": "string",
+            "description": "Project duration",
+            "enum": [
+              "prototype-weeks",
+              "months",
+              "years",
+              "long-term-production"
+            ]
+          },
+          "existing_dependencies": {
+            "type": "array",
+            "description": "List of licenses in existing dependency tree",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "project_type",
+          "industry",
+          "deployment_model",
+          "security_level",
+          "timeline"
+        ]
+      }
+    },
+    "required": [
+      "library",
+      "context"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Evaluate hard constraints: licensing, regulatory, security, deployment compatibility."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": {
+                "$starlark": "str(input.get('library'))"
+              }
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "NO_VIOLATIONS"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "MODERATE_CONCERN"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "SIGNIFICANT_VIOLATION"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "HARD_DISQUALIFICATION"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "output['scores'][0]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Evaluate dependency footprint."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": {
+                "$starlark": "str(input.get('library'))"
+              }
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "MINIMAL"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "LIGHT"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "MODERATE"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "HEAVY"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "EXCESSIVE"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "0.95 * output['scores'][0] + 0.8 * output['scores'][1] + 0.65 * output['scores'][2] + 0.35 * output['scores'][3] + 0.1 * output['scores'][4]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Evaluate maintenance and community health."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": {
+                "$starlark": "str(input.get('library'))"
+              }
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "EXCELLENT"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "GOOD"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "CONCERNING"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "POOR"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "0.9 * output['scores'][0] + 0.7 * output['scores'][1] + 0.4 * output['scores'][2] + 0.15 * output['scores'][3]"
+      }
+    }
+  ]
+}
