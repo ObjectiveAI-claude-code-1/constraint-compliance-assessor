@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Evaluates constraint compliance and risk profile of a software library. Returns a probability from 0.0 (hard constraint violation) to 1.0 (minimal risk). Context-aware evaluation considers project type, industry, deployment model, security requirements, and existing dependencies. Implements circuit-breaker mechanism where hard constraint violations drive score toward 0.0 regardless of other strengths.",
+  "description": "Evaluates library constraint compliance and risk profile. Assesses hard constraints (licensing, regulatory, security, deployment), dependency footprint, and maintenance health. Returns 0.0 (hard violation) to 1.0 (minimal risk).",
   "input_schema": {
     "type": "object",
     "description": "Input for constraint compliance assessment of a software library",
